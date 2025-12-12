@@ -1,2 +1,2 @@
-# Proyecto de Práctica Git
-Este es un proyecto para practicar el flujo de trabajo básico en Git.
+# Proyecto de práctica Git
+Este es un proyecto para practicar en Git
